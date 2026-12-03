@@ -1,7 +1,16 @@
 {
-  "version": 31,
+  "version": 32,
   "killSwitch": false,
   "announcements": [
+    {
+      "id": "manifesto-2026-12-03",
+      "kind": "announce",
+      "title": "启航宣言 · Manifesto",
+      "body": "在 SPT 的土地上，在存档的疆域里，大地贫瘠，天空无星，长夜不散。王座上的人已经腐烂，人民在饥饿、贫穷与瘟疫里等了太久。这份重量最终落在从烈火中重生的凤凰身上——火与电划过天空，撕碎那个肮脏、混乱、失序的旧时代；新王的咆哮烧尽一切，也让受苦太久的人得到救赎。一切，一切，从今晚开始。\n\nOn the land of Single Player Tarkov, in the territories of saved records, the earth is barren and the sky has gone dark — no stars, no dawn, only an endless night. In the king's castle the sovereign sits on a rotting throne, and the people endure hunger, poverty, and plague. They have waited a long time for someone to come. That burden now falls on the phoenix reborn from fierce fire. With flame and lightning across the sky, it will tear apart the filthy, disordered old era, and the roar of the new king will burn everything — and bring salvation to those who have suffered too long. Everything, everything begins tonight.\n\nНа землях Single Player Tarkov, в пределах сохранённых миров, земля бесплодна, а небо погасло — ни звёзд, ни рассвета, только бесконечная ночь. В замке короля правитель сидит на гниющем троне, а люди терпят голод, нищету и чуму. Они долго ждали, что кто-то придёт. Теперь эта ноша ложится на феникса, возрождённого из яростного огня. Пламя и молния пройдут по небу, разорвут грязную, беспорядочную старую эпоху, и рёв нового короля сожжёт всё — и принесёт спасение тем, кто страдал слишком долго. Всё, всё начинается сегодня ночью.",
+      "actionLabel": "去官网看开篇",
+      "actionUrl": "https://65tiankehan.github.io/Phoenix-DRX/",
+      "date": "2026-12-03"
+    },
     {
       "id": "v033-release",
       "title": "Phoenix DRX 0.3.3 发布：任务页打不开的问题修了，枪不再进箱子",

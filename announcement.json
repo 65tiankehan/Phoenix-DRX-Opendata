@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "killSwitch": false,
   "announcements": [
     {
@@ -19,74 +19,6 @@
       "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-releases/releases/latest",
       "date": "2026-12-19",
       "type": null
-    },
-    {
-      "id": "sponsor-wanted",
-      "kind": "announce",
-      "title": "这里可以放你的广告",
-      "body": "本条位置面向赞助者开放：模组作者、店铺、社区都想被玩家看到的话，欢迎赞助本项目换取展示位。编辑器本身永久免费，赞助只用于支持开发。",
-      "actionLabel": "去聊聊",
-      "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-Opendata/issues",
-      "date": "2026-10-23"
-    },
-    {
-      "id": "sponsor-wanted-en",
-      "kind": "announce",
-      "title": "Advertise here",
-      "body": "This slot is open to sponsors.\n\nThe announcement panel opens automatically after every update, and a post stays listed until it expires — so this is one of the first things SPT players see when they launch the editor.\n\nA good fit: mod authors, servers, shops, creators and communities who want to reach single-player Tarkov players directly, in Chinese or in English.\n\nPhoenix DRX itself is free and always will be — no ads in the editor, no account, no paywall. Sponsorship only covers development time.\n\nInterested? Open an issue on the Opendata repo and tell me what you would like to show.",
-      "actionLabel": "Get in touch",
-      "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-Opendata/issues",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "sponsor-wanted-ru",
-      "kind": "announce",
-      "title": "Место для вашей рекламы",
-      "body": "Это место открыто для спонсоров.\n\nПанель объявлений открывается автоматически после каждого обновления, и объявление висит в ней до истечения срока — его видят практически все игроки SPT при запуске редактора.\n\nКому подойдёт: авторам модов, владельцам серверов, магазинам, сообществам и создателям контента, которые хотят напрямую обратиться к игрокам в одиночный Тарков — на русском, китайском или английском.\n\nСам Phoenix DRX бесплатный навсегда: без рекламы в редакторе, без аккаунта, без платного доступа. Спонсорство покрывает только время разработки.\n\nЕсть интерес? Напишите в issue в репозитории Opendata и расскажите, что хотите разместить.",
-      "actionLabel": "Написать нам",
-      "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-Opendata/issues",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "dev-cost-zh",
-      "kind": "announce",
-      "title": "这项目花了多少：1,921.36 元现金，10 个月",
-      "body": "没有赞助商、没有收入、也没有付费版，从 2026 年 3 月做到现在。\n\n现金支出合计 1,912.21 元：DeepSeek 247.28 元、TRE（马里奥）359.90 元、火山引擎两个账号合计 1,314.18 元。全部用在写代码和排查问题上。\n\n时间：2026 年 3 月 1 日到今天共 270 天，按每天 3 小时保守估算约 800 小时。读 SPT 的数据结构、一屏一屏做界面、每次改动都拿真实存档验证、每版走一遍发版流程。\n\n截至目前收入 0 元：没有赞助、没有广告分成，也没有付费版。\n\n写出来只是记个账：项目免费，往后也不收费。想支持的话，Opendata 仓库的 Issues 里可以聊赞助位和建议。",
-      "actionLabel": "去聊聊",
-      "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-Opendata/issues",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "dev-cost-en",
-      "kind": "announce",
-      "title": "What this cost to build: ¥1,912.21 and nine months",
-      "body": "No sponsor, no revenue, no paid tier — built from March 2026 to today.\n\nOut-of-pocket spend: ¥1,912.21 in total (DeepSeek ¥238.13, TRE ¥359.90, Volcano Engine ¥1,314.18 across two accounts). All of it went into writing code and chasing down problems.\n\nTime: 270 days since 1 March 2026, roughly 800 hours at a conservative three hours a day. Reading SPT's data structures, building the UI screen by screen, verifying every change against a real save, and shipping every release.\n\nIncome so far: ¥0 — no sponsors, no ad revenue, no paid tier.\n\nThis is written down to keep an honest account: Phoenix DRX is free and stays free. If you would like to support it, the Opendata Issues page is the place for sponsorship slots and suggestions.",
-      "actionLabel": "Get in touch",
-      "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-Opendata/issues",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "dev-cost-ru",
-      "kind": "announce",
-      "title": "Сколько стоила разработка: 1912,21 ¥ и девять месяцев",
-      "body": "Без спонсоров, без дохода и без платной версии — с марта 2026 года и до сегодня.\n\nПотрачено своих денег: 1912,21 ¥ (DeepSeek 238,13 ¥, TRE 359,90 ¥, Volcano Engine 1314,18 ¥ на двух аккаунтах). Всё ушло на код и разбор проблем.\n\nВремя: 270 дней с 1 марта 2026 года, по осторожной оценке около 800 часов (три часа в день). Разбор структур данных SPT, интерфейс экран за экраном, проверка каждой правки на реальном сохранении и каждый релиз.\n\nДоход на сегодня: 0 ¥ — ни спонсоров, ни рекламы, ни платной версии.\n\nЭто написано для честного учёта: Phoenix DRX бесплатный и останется таким. Если хотите поддержать — спонсорские места и предложения в Issues репозитория Opendata.",
-      "actionLabel": "Написать нам",
-      "actionUrl": "https://github.com/65tiankehan/Phoenix-DRX-Opendata/issues",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "free-forever",
-      "kind": "announce",
-      "title": "永久免费声明",
-      "body": "Phoenix DRX 永久免费，无激活码、无会员、无有效期，欢迎反馈问题。",
-      "date": "2026-10-19"
-    },
-    {
-      "id": "tip-scav-regen",
-      "kind": "tip",
-      "title": "小贴士：Scav 冷却",
-      "body": "Scav 侦察兵的冷却时间随存活时长缩短——活着撤离的 Scav 越久，下次可玩来得越快。",
-      "date": "2026-10-23"
     }
   ]
 }
